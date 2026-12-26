@@ -54,11 +54,11 @@ Investigation Reports
 
 Detailed investigation documents:
 
-- "Chrome Vulnerability Investigation" (Investigations/Chrome-Vulnerability-Investigation.md)
-- "IIS Vulnerability Investigation" (Investigations/IIS-Vulnerability-Investigation.md)
-- "Hyper-V Vulnerability Investigation" (Investigations/Hyper-V-Vulnerability-Investigation.md)
-- "File Integrity Monitoring Investigation" (Investigations/File-Integrity-Monitoring-Investigation.md)
-- "Windows Security Event Triage" (Investigations/Windows-Security-Event-Triage.md)
+- "Chrome Vulnerability Investigation" https://github.com/cyberhoney1001/Wazuh-Windows-SOC-Investigation/blob/main/Investigations/Chrome-Vulnerability-Investigation.md
+- "IIS Vulnerability Investigation" 
+- "Hyper-V Vulnerability Investigation" 
+- "File Integrity Monitoring Investigation" 
+- "Windows Security Event Triage" 
 
 Evidence
 
