@@ -1,60 +1,96 @@
-Windows Endpoint Vulnerability Assessment and SOC Investigation Using Wazuh
+Windows Endpoint Vulnerability Assessment & SOC Investigation Using Wazuh
 
-Overview
+A hands-on cybersecurity lab project demonstrating Windows endpoint monitoring, vulnerability assessment, security event triage, remediation, and File Integrity Monitoring using Wazuh Cloud.
 
-A practical cybersecurity project focused on Windows endpoint monitoring, vulnerability assessment, security event triage, remediation and File Integrity Monitoring (FIM) using Wazuh Cloud.
+Project Overview
 
-Objectives
+This project involved deploying a Windows endpoint to Wazuh Cloud, investigating vulnerability findings, reviewing security events, testing File Integrity Monitoring, and performing software vulnerability remediation.
 
-- Deploy and monitor a Windows endpoint using Wazuh.
-- Investigate vulnerability findings across different severity levels.
-- Validate security findings against endpoint configurations.
-- Identify legitimate system activity versus potentially suspicious events.
-- Demonstrate File Integrity Monitoring.
-- Perform and document application vulnerability remediation.
+The objective was to develop practical SOC analysis skills through evidence-based investigation and documentation.
 
 Lab Environment
 
-- SIEM/XDR: Wazuh Cloud
-- Endpoint: Windows 10 Pro
-- Agent: CyberHoney-Windows-Endpoint
-- Agent ID: 001
+Component| Details
+SIEM/XDR Platform| Wazuh Cloud
+Endpoint| Windows 10 Pro
+Agent Name| CyberHoney-Windows-Endpoint
+Agent ID| 001
+FIM Test Directory| Windows SOC-Lab folder
 
-Key Activities
+Key Activities & Outcomes
 
 1. Vulnerability Assessment
 
-Reviewed selected Critical, High and Medium severity findings and assessed their applicability to the monitored endpoint.
+- Reviewed vulnerability findings across Critical, High, Medium, Low, and Informational severity levels.
+- Investigated selected IIS, Hyper-V, and Chrome vulnerability findings.
+- Checked endpoint configuration to assess component applicability.
+- Documented findings requiring further verification.
 
-2. Security Event Triage
+2. Vulnerability Remediation
 
-Reviewed selected Windows service and user-session events, distinguishing preliminary benign activity from findings requiring further validation.
+- Identified an outdated Google Chrome installation.
+- Updated Chrome from version "159.0.8154.59" to "159.0.8154.113".
+- Checked the Wazuh dashboard after remediation.
+- Observed that the monitored endpoint's current vulnerability view displayed "No vulnerabilities found."
 
 3. File Integrity Monitoring
 
-Successfully observed file modification and deletion events involving a test company record file in a monitored Windows directory.
+- Configured a Windows directory for real-time FIM monitoring.
+- Created a controlled test file.
+- Modified and deleted the file.
+- Successfully observed File Modified and File Deleted events in Wazuh.
 
-4. Vulnerability Remediation
+4. Security Event Triage
 
-Identified an outdated Google Chrome version and updated the application from "159.0.8154.59" to "159.0.8154.113".
+Reviewed selected Windows events involving:
+
+- User logoff activity.
+- Windows Clipboard User Service.
+- Claude application-related service activity.
+
+Where evidence was insufficient, findings were documented as requiring further validation rather than being labelled definitively benign or malicious.
+
+Investigation Reports
+
+Detailed investigation documents:
+
+- "Chrome Vulnerability Investigation" (Investigations/Chrome-Vulnerability-Investigation.md)
+- "IIS Vulnerability Investigation" (Investigations/IIS-Vulnerability-Investigation.md)
+- "Hyper-V Vulnerability Investigation" (Investigations/Hyper-V-Vulnerability-Investigation.md)
+- "File Integrity Monitoring Investigation" (Investigations/File-Integrity-Monitoring-Investigation.md)
+- "Windows Security Event Triage" (Investigations/Windows-Security-Event-Triage.md)
+
+Evidence
+
+Supporting screenshots and evidence are organised in the repository:
+
+- Agent Deployment
+- Vulnerability Assessment
+- FIM Events
+- Remediation
+
+See "Evidence Index" (Evidence.md).
 
 Skills Demonstrated
 
-- SIEM monitoring
+- SIEM monitoring with Wazuh
 - Windows endpoint security
 - Vulnerability assessment
 - Security event triage
 - File Integrity Monitoring
 - Vulnerability remediation
-- Security documentation
+- Evidence collection and technical documentation
+- Security analysis and reporting
 
-Project Evidence
+Key Takeaways
 
-Evidence and investigation notes are organised in the repository folders.
+This project strengthened my ability to investigate security findings beyond dashboard alerts, validate endpoint configurations, document uncertainty, perform remediation, and verify observed outcomes.
+
+It also reinforced the importance of evidence-based security analysis.
 
 Disclaimer
 
-This project was conducted in a controlled personal lab environment for educational and portfolio purposes. Findings are documented based on observed endpoint evidence and available vulnerability information. Preliminary assessments are distinguished from confirmed conclusions.
+This was a controlled personal lab project conducted for educational and portfolio purposes. Findings and conclusions are based on the available endpoint evidence and investigation scope. Preliminary assessments are distinguished from confirmed results.
 
 Author
 
